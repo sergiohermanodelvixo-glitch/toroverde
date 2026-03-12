@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToroVerde</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">TOROVERDE</div>
+
+    <div class="buscador-contenedor">
+      <input type="text" id="buscador" placeholder="Buscar productos...">
+    </div>
+
+    <div class="carrito-icono" id="abrirCarrito">
+      🛒 <span id="contadorCarrito">0</span>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <button class="filtro-btn activo" data-categoria="todos">Todos</button>
+    <button class="filtro-btn" data-categoria="zapatillas">Zapatillas</button>
+    <button class="filtro-btn" data-categoria="poleras">Poleras</button>
+    <button class="filtro-btn" data-categoria="camisetas">Camisetas</button>
+    <button class="filtro-btn" data-categoria="pantalones">Pantalones</button>
+    <button class="filtro-btn" data-categoria="shorts">Shorts</button>
+    <button class="filtro-btn" data-categoria="chuteadores">Chuteadores</button>
+  </nav>
+
+  <section class="hero">
+    <h1>Tienda ToroVerde</h1>
+    <p>Ropa y calzado deportivo con estilo verde y negro.</p>
+  </section>
+
+  <main>
+    <section class="productos-seccion">
+      <h2 id="tituloSeccion">Todos los productos</h2>
+      <div class="productos" id="contenedorProductos"></div>
+    </section>
+  </main>
+
+  <aside class="carrito-panel" id="carritoPanel">
+    <div class="carrito-header">
+      <h2>Carrito</h2>
+      <button id="cerrarCarrito">X</button>
+    </div>
+
+    <div id="carritoItems" class="carrito-items">
+      <p class="carrito-vacio">Tu carrito está vacío.</p>
+    </div>
+
+    <div class="carrito-footer">
+      <h3>Total: $<span id="totalCarrito">0</span></h3>
+      <button class="btn-finalizar" id="btnFinalizar">Finalizar compra</button>
+      <button class="btn-vaciar" id="vaciarCarrito">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <p>© 2026 ToroVerde - Todos los derechos reservados</p>
+  </footer>
+
+  <a href="#" class="whatsapp-btn" id="btnWhatsApp" target="_blank">WhatsApp</a>
+
+  <div class="notificacion" id="notificacion">Producto agregado</div>
+
+  <div class="modal" id="modalProducto">
+    <div class="modal-box">
+      <button class="cerrar-modal" id="cerrarModal">X</button>
+      <div id="modalContenido"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

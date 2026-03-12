@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producto - ToroVerde</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">TOROVERDE</div>
+
+    <div class="buscador-contenedor">
+      <a href="index.html" class="btn-volver">← Volver a la tienda</a>
+    </div>
+
+    <div class="carrito-icono" id="abrirCarrito">
+      🛒 <span id="contadorCarrito">0</span>
+    </div>
+  </header>
+
+  <main class="producto-pagina">
+    <div class="producto-detalle" id="productoDetalle"></div>
+  </main>
+
+  <aside class="carrito-panel" id="carritoPanel">
+    <div class="carrito-header">
+      <h2>Carrito</h2>
+      <button id="cerrarCarrito">X</button>
+    </div>
+
+    <div id="carritoItems" class="carrito-items">
+      <p class="carrito-vacio">Tu carrito está vacío.</p>
+    </div>
+
+    <div class="carrito-footer">
+      <h3>Total: $<span id="totalCarrito">0</span></h3>
+      <button class="btn-finalizar" id="btnFinalizar">Finalizar compra</button>
+      <button class="btn-vaciar" id="vaciarCarrito">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <a href="#" class="whatsapp-btn" id="btnWhatsApp" target="_blank">WhatsApp</a>
+
+  <div class="notificacion" id="notificacion">Producto agregado</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
